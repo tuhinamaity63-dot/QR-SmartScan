@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QR SmartScan</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- QR Scanner Library -->
+    <script src="https://unpkg.com/html5-qrcode"></script>
+
+    <!-- QR Generator Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>QR SmartScan</h1>
+        <p>Smart QR Code Scanner and Generator</p>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+            <h2>📷 Scan QR Code</h2>
+
+            <div id="reader"></div>
+
+            <button id="startBtn">Start Camera</button>
+            <button id="stopBtn">Stop Camera</button>
+
+            <p class="note">
+                Allow camera permission when your browser asks.
+            </p>
+
+            <h3>Scan QR from Image</h3>
+            <input type="file" id="qrImage" accept="image/*">
+        </section>
+
+        <section class="card">
+            <h2>📄 Scan Result</h2>
+
+            <div id="result">
+                Your scanned result will appear here.
+            </div>
+
+            <p id="category">Category: Not detected</p>
+
+            <button id="copyBtn">Copy Result</button>
+        </section>
+
+        <section class="card">
+            <h2>✨ Generate QR Code</h2>
+
+            <input
+                type="text"
+                id="qrText"
+                placeholder="Enter text or website URL"
+            >
+
+            <button id="generateBtn">Generate QR</button>
+
+            <div id="qrcode"></div>
+        </section>
+
+        <section class="card">
+            <h2>📚 Scan History</h2>
+
+            <ul id="historyList"></ul>
+
+            <button id="exportBtn">Export History CSV</button>
+            <button id="clearBtn">Clear History</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Developed as a Web Development Project | QR SmartScan</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
